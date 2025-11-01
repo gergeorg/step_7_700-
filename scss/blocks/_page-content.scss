@@ -1,0 +1,54 @@
+@use '../global/variables';
+@use '../global/mixins';
+
+.page-content {
+  padding: 40px 0 120px;
+
+  @include mixins.vp-1023 {
+    padding: 30px 0 80px;
+  }
+
+  @include mixins.vp-767 {
+    padding: 20px 0 60px;
+  }
+
+  &__title {
+    max-width: 840px;
+    margin: 0 auto 60px;
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 60px;
+    text-align: center;
+    text-transform: uppercase;
+
+    @include mixins.vp-1023 {
+      max-width: 620px;
+      margin: 0 auto 40px;
+      font-size: 48px;
+      line-height: 108%;
+    }
+
+    @include mixins.vp-767 {
+      max-width: 335px;
+      margin: 0 auto 30px;
+      font-size: 32px;
+      line-height: 106%;
+    }
+  }
+
+  &__title--h2 {
+    font-size: 48px;
+    line-height: 48px;
+
+    @include mixins.vp-1023 {
+      font-size: 40px;
+      line-height: 110%;
+    }
+
+    @include mixins.vp-767 {
+      font-size: 30px;
+      line-height: 107%;
+    }
+  }
+}
+

@@ -1,0 +1,179 @@
+@use '../global/variables';
+@use '../global/mixins';
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 30px;
+  background-color: variables.$color-twilight-blue;
+  border-radius: 20px;
+  min-height: 463px;
+
+  @include mixins.vp-1023 {
+    min-height: 373px;
+  }
+
+  @include mixins.vp-767 {
+    height: 460px;
+    padding: 20px;
+  }
+
+  &__job-title {
+    font-size: 14px;
+    line-height: 18px;
+    margin: 0 0 5px 0;
+
+    @include mixins.vp-767 {
+      font-size: 12px;
+      line-height: 117%;
+    }
+  }
+
+  &__name {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+
+    @include mixins.vp-767 {
+      margin: 0 0 15px 0;
+      font-size: 20px;
+      line-height: 110%;
+    }
+  }
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+    height: 100%;
+
+    @include mixins.vp-767 {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+
+  &__img {
+    width: 220px;
+    height: 100%;
+    border-radius: 12px;
+
+    @include mixins.vp-767 {
+      width: 120px;
+    }
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  &__quote {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    line-height: 22px;
+
+    @include mixins.vp-767 {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      line-height: 129%;
+    }
+  }
+
+  &--center &__quote {
+    text-align: center;
+  }
+
+  &__quote-text {
+    margin: 0;
+    
+  }
+
+  &__description {
+    max-width: 270px;
+    margin: 0 0 20px auto;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: right;
+
+    @include mixins.vp-1023 {
+      max-width: 300px;
+    }
+
+    @include mixins.vp-767 {
+      max-width: 240px;
+      font-size: 12px;
+      line-height: 117%;
+    }
+  }
+
+  &--center &__description {
+    text-align: center;
+    
+    @include mixins.vp-1023 {
+      text-align: right;
+    }
+  }
+
+  &--center &__quote-text {
+    @include mixins.vp-1023 {
+      text-align: left;
+    }
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+
+    @include mixins.vp-1023 {
+      justify-content: flex-end;
+    }
+
+    @include mixins.vp-767 {
+      justify-content: center;
+    }
+  }
+
+  &__link {
+    width: 140px;
+    padding: 7px;
+    font-size: 14px;
+    line-height: 18px;
+    color: variables.$color-blue-charcoa;
+    text-align: center;
+    border-radius: 40px;
+
+    &:hover, &:focus-visible {
+      text-decoration: underline;
+    }
+    
+
+    &--secondary {
+      transition: background-color .3s ease-in-out;
+
+      &:hover, &:focus-visible {
+        text-decoration: none;
+        background-color: variables.$color-chrome-white;
+      }
+    }
+    
+
+    @include mixins.vp-767 {
+      padding: 9px;
+      font-size: 12px;
+      line-height: 117%;
+    }
+  }
+
+  &__link--secondary {
+    background-color: variables.$color-ecru-white;
+  }
+}

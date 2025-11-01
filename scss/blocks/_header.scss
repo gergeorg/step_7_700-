@@ -1,0 +1,55 @@
+@use '../global/variables';
+@use '../global/mixins';
+
+.header {
+  padding: 25px 0 23px;
+  border-bottom: 1px solid variables.$color-gainsboro;
+
+  @include mixins.vp-1023 {
+    padding: 18px 0 12px;
+  }
+
+  @include mixins.vp-767 {
+    padding: 18px 0 17px;
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__menu {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 60px;
+    height: 23px;
+    margin: 0 72px 0 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    transform: translateY(-50%);
+    cursor: pointer;
+
+    @include mixins.vp-1023 {
+      right: 0;
+      left: auto;
+      margin: 0;
+      width: 55px;
+      // margin: 0 0 0 72px;
+    }
+  }
+
+  &__logo-link {
+    color: variables.$color-blue-charcoa;
+  }
+
+  &__logo {
+    @include mixins.vp-767 {
+      width: 88px;
+      height: 20px;
+    }
+  }
+}
+

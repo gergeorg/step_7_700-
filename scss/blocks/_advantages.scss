@@ -1,0 +1,90 @@
+@use '../global/variables';
+@use '../global/mixins';
+
+.advantages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  width: 990px;
+  margin: 0 auto 120px;
+  padding: 0;
+  border-right: 1px solid variables.$color-blue-charcoa;
+  border-left: 1px solid variables.$color-blue-charcoa;
+  list-style: none;
+
+  @include mixins.vp-1023 {
+    margin: 0 auto 80px;
+    width: auto;
+  }
+
+  @include mixins.vp-767 {
+    margin: 0 auto 60px;
+    flex-direction: column;
+    border-right: none;
+    border-left: none;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(33.33% - 20px);
+
+    @include mixins.vp-767 {
+      width: 220px;
+    }
+  }
+
+  &__item--accent {
+    padding: 20px;
+    background-color: variables.$color-twilight-blue;
+    border-radius: 0 60px 0 60px;
+
+    @include mixins.vp-1023 {
+      padding: 25px;
+    }
+
+    @include mixins.vp-767 {
+      padding: 15px;
+    }
+  }
+
+  &__number {
+    margin: 0 0 10px 0;
+    font-size: 54px;
+    font-weight: 200;
+    line-height: 60px;
+    color: variables.$color-blue-charcoa;
+
+    @include mixins.vp-1023 {
+      font-size: 40px;
+      line-height: 110%;
+    }
+
+    @include mixins.vp-767 {
+      margin: 0 0 5px 0;
+      font-size: 28px;
+      line-height: 114%;
+    }
+  }
+
+  &__text {
+    width: 190px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 22px;
+    color: variables.$color-blue-charcoa;
+    text-align: center;
+
+    @include mixins.vp-1023 {
+      line-height: 125%;
+    }
+
+    @include mixins.vp-767 {
+      font-size: 14px;
+      line-height: 129%;
+    }
+  }
+}
