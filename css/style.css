@@ -755,6 +755,9 @@ a {
   font-size: 16px;
   line-height: 24px;
 }
+.footer__contacts-mail:hover, .footer__contacts-mail:focus-visible {
+  text-decoration: underline;
+}
 @media (max-width: 1023px) {
   .footer__contacts-mail {
     font-size: 14px;
@@ -764,6 +767,9 @@ a {
   font-size: 22px;
   line-height: 24px;
   letter-spacing: -0.02em;
+}
+.footer__contacts-tel:hover, .footer__contacts-tel:focus-visible {
+  text-decoration: underline;
 }
 @media (max-width: 1023px) {
   .footer__contacts-tel {
@@ -823,6 +829,9 @@ a {
   font-size: 16px;
   font-weight: 300;
   line-height: 24px;
+}
+.footer__nav-link:hover, .footer__nav-link:focus-visible {
+  text-decoration: underline;
 }
 @media (max-width: 1023px) {
   .footer__nav-link {
@@ -1142,22 +1151,26 @@ a {
 .technical-work__socials {
   margin: 0 auto;
 }
-.technical-work__footer {
+
+.work-footer {
   padding: 30px 0;
 }
-.technical-work__contacts {
+.work-footer__contacts {
   display: flex;
   justify-content: center;
   gap: 30px;
 }
 @media (max-width: 1023px) {
-  .technical-work__contacts {
+  .work-footer__contacts {
     gap: 20px;
   }
 }
-.technical-work__contacts-mail, .technical-work__contacts-tel {
+.work-footer__contacts-mail, .work-footer__contacts-tel {
   font-weight: 300;
   font-size: 14px;
   line-height: 129%;
   color: #1d252d;
+}
+.work-footer__contacts-mail:hover, .work-footer__contacts-mail:focus-visible, .work-footer__contacts-tel:hover, .work-footer__contacts-tel:focus-visible {
+  text-decoration: underline;
 }/*# sourceMappingURL=style.css.map */
